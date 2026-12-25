@@ -1,5 +1,7 @@
 # Sistema de Gestão de Estoque — React + Node.js + MySQL
 
+![Tela do projeto](screenshot.png)
+
 Projeto full-stack completo: cadastro, edição, exclusão e listagem de produtos,
 com resumo de estoque (total de itens e valor total).
 
